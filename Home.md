@@ -1,6 +1,8 @@
 # Open Source Fluorescence Microscope
+*This wiki explains how to build and automate an Open Source fluorescence microscope*
 
-## This wiki explains how to build and automate an Open Source fluorescence microscope
+## Introduction
+
 Originally, we built a fluorescence microscope to study the fluorescence of microalgae (_Chlamydomonas reinhardtii_, Ø 10 µm). The majority of the instrument was built using Thorlabs components and proprietary automated parts. Some other parts, such as the motorized sample stage and the focus motor were designed by us using 3D printing and automated with Arduino. We then evaluated the possibility to develop a fully Open instrument using in particular the OpenUC2 library and identified where we could design our own parts and where were the limitations to reducing the costs.
 
  <p align="center">
@@ -32,3 +34,6 @@ LINK TO CAMERA CONTROL
 ## Database and experiments
 
 LNNK TO EXAMPLES
+
+## Contribute
+
