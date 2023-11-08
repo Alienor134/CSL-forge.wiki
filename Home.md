@@ -1,5 +1,5 @@
 # Open Source Fluorescence Microscope
-*This wiki explains how to build and automate an Open Source fluorescence microscope*
+**This wiki explains how to build and automate an Open Source fluorescence microscope**
 
 ## Introduction
 
