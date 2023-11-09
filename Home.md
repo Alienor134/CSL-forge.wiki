@@ -23,7 +23,7 @@ The following sections will guide you through the building of the different part
 
 <div align="center">
 
-| LED combination        | <img src="https://user-images.githubusercontent.com/20478886/234917096-ce442fd7-9bc1-49f0-9840-b0620c93ff43.jpg" width=200> | [build details](https://github.com/SonyCSLParis/UC2_Fluorescence_microscope/blob/main/step_by_step.md#objective-1-inject-2-leds-combined-with-a-dichroic-filter-into-an-optical-fiber) |
+| LED combination        | <img src="https://github.com/Alienor134/CSL-forge/assets/20478886/7aa49526-eede-44bf-8231-ce9d970ed84f" width=200> | [build details](https://github.com/SonyCSLParis/UC2_Fluorescence_microscope/blob/main/step_by_step.md#objective-1-inject-2-leds-combined-with-a-dichroic-filter-into-an-optical-fiber) |
 |------------------------|-----------------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | LED control Thorlabs   | <img src="https://github.com/Alienor134/CSL-forge/assets/20478886/7a2a338a-a87c-4639-b2c4-d9b3a00d9bf6" width=200> | [part documentation](https://www.thorlabs.com/newgrouppage9.cfm?objectgroup_id=2616)                                                                                                   |
 | 4 LED control Thorlabs | <img src="https://github.com/Alienor134/CSL-forge/assets/20478886/d077a2f1-8ede-4693-9445-51e76ad375b5" width=200> | [part documentation](https://www.thorlabs.com/newgrouppage9.cfm?objectgroup_id=3832)                                                                                                   |
@@ -99,6 +99,6 @@ In [this repository](https://github.com/SonyCSLParis/UC2_Fluorescence_microscope
 
 In [this repository](https://github.com/Alienor134/CSL-forge), we provide an extensive example of a project based on the microscope and libraries. It uses a database system to organise the experiments and save the output. 
 
-
-<img width="832" alt="plots" src="https://github.com/Alienor134/CSL-forge/assets/20478886/8bab56f3-c996-4d15-98d9-22fb675a1095">
-
+<div align="center">
+<img width="700" alt="plots" src="https://github.com/Alienor134/CSL-forge/assets/20478886/8bab56f3-c996-4d15-98d9-22fb675a1095">
+</div>
