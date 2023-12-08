@@ -50,7 +50,7 @@ The following sections will guide you through the building of the different part
 
 | XY-motorized stage     | <img src="https://user-images.githubusercontent.com/20478886/234917096-ce442fd7-9bc1-49f0-9840-b0620c93ff43.jpg" width=200>| [build details](https://github.com/SonyCSLParis/Motorized-stage/tree/main/XY-stage) |
 |------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------------------|
-| Z-focus (mix Thorlabs) | [<img src="https://user-images.githubusercontent.com/20478886/234916360-f88d8eee-468c-4019-a319-57cfc0e260fb.jpg" width=200>| [build detailsl](https://github.com/SonyCSLParis/Motorized-stage/tree/main/Z-stage/PiezoThorlabs) |
+| Z-focus (mix Thorlabs) | [<img src="https://user-images.githubusercontent.com/20478886/234916360-f88d8eee-468c-4019-a319-57cfc0e260fb.jpg" width=200>| [build details](https://github.com/SonyCSLParis/Motorized-stage/tree/main/Z-stage/PiezoThorlabs) |
 | Z-focus                | [<img src="https://user-images.githubusercontent.com/20478886/234916331-f735a618-023f-4e14-959b-d6b5563ef728.jpg" width=200> | [build details](https://github.com/SonyCSLParis/Motorized-stage/tree/main/Z-stage/FocusMicroscope) |
 
 </div>
